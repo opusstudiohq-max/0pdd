@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+html, body { height: 100%; }
+body {
+  background: #131314;
+  color: #e3e3e3;
+  font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, sans-serif;
+}
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #3c3f43; border-radius: 8px; }
+@keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+.shimmer {
+  background: linear-gradient(90deg, #1e1f20 25%, #2d2f31 50%, #1e1f20 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+@keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.fade-up { animation: fadeUp .25s ease-out both; }
+.gradient-text {
+  background: linear-gradient(90deg, #4285f4, #9b72cb, #d96570);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
